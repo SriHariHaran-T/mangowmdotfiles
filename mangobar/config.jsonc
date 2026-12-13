@@ -15,8 +15,7 @@
     "modules-center": [],
     "modules-right": [
         "hideclients",
-        "tray",
-        "network",
+       	// "tray",
         // "keymode",
         // "keyboardlayout",
         "cpu",
@@ -24,12 +23,11 @@
         "pulseaudio",
         "clock#date",
         "clock#time",
-        "custom/power"
     ],
 
     "workspaces": {
-        "hide-empty": true,
-        // "pinned": [1, 2],
+        "hide-empty": false,
+        // "pinned": [1, 2, 3, 4, 5],
         // "tag-names": ["1", "2", "3", "编", "网"],
         "overview-label": "OVERVIEW",
         "on-click": "activate",
@@ -47,20 +45,20 @@
         "format": "{short}"
     },
 
-    "network": {
+   // "network": {
         // Placeholders: {ifname}/{} interface, {ipaddr}/{ip} IPv4 address,
         // {ssid}/{essid}, {signal} icon, {strength}/{signal-percent} percent,
         // {status}, {type}, {icon}, {down}/{up} (speed in format-alt)
-        "format": "{icon} {ifname}",
-        "format-wifi": "{signal} {ssid}",
-        "format-disconnected": "{icon}",
-        "icon-wifi": "󰖩",
-        "icon-ethernet": "󰈀",
-        "icon-disconnected": "󰖪",
-        "signal-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
-        "format-alt": "↓{down} ↑{up}",
+   //     "format": "{icon} {ifname}",
+   //     "format-wifi": "{signal} {ssid}",
+   //     "format-disconnected": "{icon}",
+   //     "icon-wifi": "󰖩",
+   //     "icon-ethernet": "󰈀",
+   //     "icon-disconnected": "󰖪",
+   //     "signal-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+   //     "format-alt": "↓{down} ↑{up}",
         // "interval": 1  // seconds; omit to use the global "sys-interval"
-    },
+   // },
     "hideclients": {
         "format": " {}"
     },
@@ -89,11 +87,6 @@
     "tray": {
         "icon-size": 25,
         "spacing": 10
-    },
-
-    "custom/power": {
-        "format": "󰣇",
-        "on-click": "wlogout -C ~/.config/mango/wlogout/style.css -l ~/.config/mango/wlogout/layout -b 6 --protocol layer-shell",
-        "on-click-right": "sleep 0.1s && swaync-client -t -sw"
     }
+
 }
