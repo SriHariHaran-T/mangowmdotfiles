@@ -15,8 +15,8 @@
 /* font-family / font-size / font-weight.
  * The config.jsonc "font" value is the fallback when CSS sets no font. */
 * {
-    font-family: "DepartureMono Nerd Font";
-    font-size: 14px;
+    font-family: "DepartureMono Nerd Font", monospace;
+    font-size: 13px;
     font-weight: bold;
 }
 
@@ -75,7 +75,7 @@
 /* Window title */
 #title {
     background-color: #bd788a;
-    color: #111111;
+    color: #000000;
 }
 
 /* Right-side system modules */
@@ -155,4 +155,15 @@ menuitem {
 menuitem:hover {
     color: #1b1a1a;
     background-color: #b8bb26;
+}
+
+#custom-music {
+    background-color:  #bd788a;
+    color: #1b1a1a;
+    font-family: "DepartureMono Nerd Font", monospace;
+    font-size: 13px;
+    padding: 0 12px;
+    margin: 4px 2px;
+    border-radius: 6px;
+    border: 1px solid #504945;
 }

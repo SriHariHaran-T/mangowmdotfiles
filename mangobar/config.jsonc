@@ -15,6 +15,7 @@
     "modules-center": [],
     "modules-right": [
         "hideclients",
+	"custom/music",
        	// "tray",
         // "keymode",
         // "keyboardlayout",
@@ -22,7 +23,7 @@
         "memory",
         "pulseaudio",
         "clock#date",
-        "clock#time",
+        "clock#time"
     ],
 
     "workspaces": {
@@ -44,7 +45,12 @@
     "keyboardlayout": {
         "format": "{short}"
     },
-
+    "custom/music": {
+	"format": "󰎇 {}",
+	"exec": "playerctl metadata --format '{{ artist }} - {{ title }}'",
+	"interval": 1,
+	"on-click": "playerctl play-pause"
+    },
    // "network": {
         // Placeholders: {ifname}/{} interface, {ipaddr}/{ip} IPv4 address,
         // {ssid}/{essid}, {signal} icon, {strength}/{signal-percent} percent,
