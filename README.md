@@ -2,13 +2,13 @@
 
 My personal MangoWM dotfiles! 
 
-This repository contains my current desktop configuration, featuring a Gruvbox-inspired color scheme, custom Mangobar setup, Rofi themes, and a few other customizations.
+This repository contains my current desktop configuration, featuring a Gruvbox-inspired color scheme, custom Mangobar setup, Rofi, and a few other customizations.
 
 I'm still relatively new to Linux ricing and MangoWC, so these configurations might not be perfect. There may be mistakes, unnecessary configurations, or things that could be improved. Feel free to suggest improvements!
 
 ## Preview
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5bbdf8e1-788d-40b8-8519-62c3413d1277" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2ffc89fc-8307-4a44-a578-6ab80fddec6c" />
 
 ## What's included?
 
