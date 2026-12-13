@@ -8,7 +8,7 @@ I'm still relatively new to Linux ricing and MangoWC, so these configurations mi
 
 ## Preview
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b37046a1-3244-4d2d-8f89-3ce6d4d0a288" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5bbdf8e1-788d-40b8-8519-62c3413d1277" />
 
 ## What's included?
 
@@ -57,7 +57,7 @@ These dotfiles are primarily configured for an Arch Linux setup running MangoWC.
 
 ### Fonts & Themes
 
-- JetBrainsMono Nerd Font
+- DepartureMono Nerd Font
 - Gruvbox Dark GTK theme
 - Gruvbox-inspired Rofi theme
 
